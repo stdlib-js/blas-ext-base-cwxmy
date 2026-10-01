@@ -22,6 +22,8 @@
 
 <details>
 
+-   [`4142981`](https://github.com/stdlib-js/stdlib/commit/414298163423cdbd514f26569e7de322d2129104) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`b41c953`](https://github.com/stdlib-js/stdlib/commit/b41c953b185783768ac50677b4e07eeae0b84cdc) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`b2f0ffd`](https://github.com/stdlib-js/stdlib/commit/b2f0ffdbd8ff6823a4b7ccaccab0c06648606c60) - **feat:** add `blas/ext/base/cwxmy` [(#13714)](https://github.com/stdlib-js/stdlib/pull/13714) _(by Karan Anand, Athan Reines)_
 
 </details>
